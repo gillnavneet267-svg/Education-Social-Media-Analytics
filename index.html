@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Education & Social Media Distraction Analytics - Enhanced</title>
+    <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1>Education & Social Media Analytics</h1>
+                <p class="subtitle">Student Performance, Digital Distraction & Academic Metrics</p>
+            </div>
+        </header>
+
+        <!-- Navigation -->
+        <nav class="navbar">
+            <ul class="nav-list">
+                <li><a href="#all-graphs" class="nav-link">📊 All Graphs</a></li>
+                <li><a href="#overview" class="nav-link">📈 Overview</a></li>
+                <li><a href="#demographics" class="nav-link">👥 Demographics</a></li>
+                <li><a href="#academics" class="nav-link">🎓 Academics</a></li>
+                <li><a href="#digital" class="nav-link">📱 Digital</a></li>
+                <li><a href="#impact" class="nav-link">⚡ Impact</a></li>
+            </ul>
+        </nav>
+
+        <!-- Main Two-Column Layout -->
+        <div class="main-wrapper">
+            <!-- Left Sidebar - Filters -->
+            <aside class="sidebar-filter">
+                <section id="filter-panel" class="filter-panel active">
+                    <div class="filter-container">
+                        <div class="filter-header">
+                            <h2>📊 Filters</h2>
+                        </div>
+
+                        <div class="filter-controls">
+                            <!-- Filter by Education Level -->
+                            <div class="filter-group">
+                                <label for="education-filter">
+                                    <strong>Education Level</strong>
+                                </label>
+                                <select id="education-filter" class="filter-select">
+                                    <option value="">All Levels</option>
+                                    <option value="High School">High School</option>
+                                    <option value="Diploma">Diploma</option>
+                                    <option value="Undergraduate">Undergraduate</option>
+                                    <option value="Postgraduate">Postgraduate</option>
+                                </select>
+                            </div>
+
+                            <!-- Filter by Gender -->
+                            <div class="filter-group">
+                                <label for="gender-filter">
+                                    <strong>Gender</strong>
+                                </label>
+                                <select id="gender-filter" class="filter-select">
+                                    <option value="">All Genders</option>
+                                    <option value="Male">Male</option>
+                                    <option value="Female">Female</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                            </div>
+
+                            <!-- Filter by Stress Level -->
+                            <div class="filter-group">
+                                <label for="stress-filter">
+                                    <strong>Stress Level</strong>
+                                </label>
+                                <select id="stress-filter" class="filter-select">
+                                    <option value="">All Levels</option>
+                                    <option value="Low">Low</option>
+                                    <option value="Medium">Medium</option>
+                                    <option value="High">High</option>
+                                </select>
+                            </div>
+
+                            <!-- Filter by Academic Performance -->
+                            <div class="filter-group">
+                                <label for="performance-filter">
+                                    <strong>Academic Performance</strong>
+                                </label>
+                                <select id="performance-filter" class="filter-select">
+                                    <option value="">All Levels</option>
+                                    <option value="Excellent">Excellent</option>
+                                    <option value="Good">Good</option>
+                                    <option value="Average">Average</option>
+                                    <option value="Below Average">Below Average</option>
+                                </select>
+                            </div>
+
+                            <!-- Filter by Internet Usage -->
+                            <div class="filter-group">
+                                <label for="internet-filter">
+                                    <strong>Internet Usage</strong>
+                                </label>
+                                <select id="internet-filter" class="filter-select">
+                                    <option value="">All Usage</option>
+                                    <option value="Low">Low</option>
+                                    <option value="Medium">Medium</option>
+                                    <option value="High">High</option>
+                                </select>
+                            </div>
+
+                            <!-- Filter by Device -->
+                            <div class="filter-group">
+                                <label for="device-filter">
+                                    <strong>Primary Device</strong>
+                                </label>
+                                <select id="device-filter" class="filter-select">
+                                    <option value="">All Devices</option>
+                                    <option value="Mobile">Mobile</option>
+                                    <option value="Laptop">Laptop</option>
+                                    <option value="Tablet">Tablet</option>
+                                </select>
+                            </div>
+
+                            <div class="filter-buttons">
+                                <button class="btn-apply" onclick="applyFilters()">Apply</button>
+                                <button class="btn-reset" onclick="resetFilters()">Reset</button>
+                            </div>
+                        </div>
+
+                        <div class="filter-info">
+                            <p id="filter-status">No filters applied</p>
+                        </div>
+                    </div>
+                </section>
+            </aside>
+
+            <!-- Right Content - All Graphs -->
+            <div class="graphs-content">
+                <main class="dashboard show-all-graphs">
+                    <!-- All Graphs Section - Always Visible -->
+                    <section id="all-graphs" class="dashboard-section show">
+                        <h2 class="section-title">📊 All Visualizations (15 Charts)</h2>
+                        <div class="charts-grid-full">
+                            <div class="chart-card">
+                                <div class="chart-header">
+                                    <h3>Gender Distribution</h3>
+                                </div>
+                                <div class="chart-container">
+                                    <img src="static/images/gender_distribution.png" alt="Gender Distribution" class="chart-image">
+                                </div>
+                            </div>
+
+                            <div class="chart-card">
+                                <div class="chart-header">
+                                    <h3>Education Level</h3>
+                                </div>
+                                <div class="chart-container">
+                                    <img src="static/images/education_level_distribution.png" alt="Education Level" class="chart-image">
+                                </div>
+                            </div>
+
+                            <div class="chart-card">
+                                <div class="chart-header">
+                                    <h3>Study vs Social Media</h3>
+                                </div>
+                                <div class="chart-container">
+                                    <img src="static/images/study_vs_social_media.png" alt="Study vs Social Media" class="chart-image">
+                                </div>
+                            </div>
+
+                            <div class="chart-card">
+                                <div class="chart-header">
+                                    <h3>Distraction Score</h3>
+                                </div>
+                                <div class="chart-container">
+                                    <img src="static/images/social_media_distraction_score.png" alt="Distraction Score" class="chart-image">
+                                </div>
+                            </div>
+
+                            <div class="chart-card">
+                                <div class="chart-header">
+                                    <h3>GPA Distribution</h3>
+                                </div>
+                                <div class="chart-container">
+                                    <img src="static/images/gpa_distribution.png" alt="GPA Distribution" class="chart-image">
+                                </div>
+                            </div>
+
+                            <div class="chart-card">
+                                <div class="chart-header">
+                                    <h3>Social Platform Usage</h3>
+                                </div>
+                                <div class="chart-container">
+                                    <img src="static/images/social_media_platform_usage.png" alt="Platform Usage" class="chart-image">
+                                </div>
+                            </div>
+
+                            <div class="chart-card">
+                                <div class="chart-header">
+                                    <h3>Device Usage</h3>
+                                </div>
+                                <div class="chart-container">
+                                    <img src="static/images/device_usage_distribution.png" alt="Device Usage" class="chart-image">
+                                </div>
+                            </div>
+
+                            <div class="chart-card">
+                                <div class="chart-header">
+                                    <h3>Academic Performance</h3>
+                                </div>
+                                <div class="chart-container">
+                                    <img src="static/images/academic_performance_distribution.png" alt="Academic Performance" class="chart-image">
+                                </div>
+                            </div>
+
+                            <div class="chart-card">
+                                <div class="chart-header">
+                                    <h3>Stress Level</h3>
+                                </div>
+                                <div class="chart-container">
+                                    <img src="static/images/stress_level_distribution.png" alt="Stress Level" class="chart-image">
+                                </div>
+                            </div>
+
+                            <div class="chart-card">
+                                <div class="chart-header">
+                                    <h3>Sleep Hours</h3>
+                                </div>
+                                <div class="chart-container">
+                                    <img src="static/images/sleep_hours_distribution.png" alt="Sleep Hours" class="chart-image">
+                                </div>
+                            </div>
+
+                            <div class="chart-card">
+                                <div class="chart-header">
+                                    <h3>GPA vs Distraction</h3>
+                                </div>
+                                <div class="chart-container">
+                                    <img src="static/images/gpa_vs_distraction_score.png" alt="GPA vs Distraction" class="chart-image">
+                                </div>
+                            </div>
+
+                            <div class="chart-card">
+                                <div class="chart-header">
+                                    <h3>Attendance vs Social</h3>
+                                </div>
+                                <div class="chart-container">
+                                    <img src="static/images/attendance_vs_social_media.png" alt="Attendance vs Social" class="chart-image">
+                                </div>
+                            </div>
+
+                            <div class="chart-card">
+                                <div class="chart-header">
+                                    <h3>Internet Usage</h3>
+                                </div>
+                                <div class="chart-container">
+                                    <img src="static/images/internet_usage_distribution.png" alt="Internet Usage" class="chart-image">
+                                </div>
+                            </div>
+
+                            <div class="chart-card">
+                                <div class="chart-header">
+                                    <h3>Screen Time vs Focus</h3>
+                                </div>
+                                <div class="chart-container">
+                                    <img src="static/images/screen_time_vs_focus.png" alt="Screen Time vs Focus" class="chart-image">
+                                </div>
+                            </div>
+
+                            <div class="chart-card">
+                                <div class="chart-header">
+                                    <h3>Social Media Hours</h3>
+                                </div>
+                                <div class="chart-container">
+                                    <img src="static/images/social_media_hours_distribution.png" alt="Social Media Hours" class="chart-image">
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Overview Cards -->
+    <section id="overview-cards" class="dashboard-section show">
+        <h2 class="section-title">� Dashboard Overview</h2>
+        <div class="overview-cards-grid">
+            <div class="overview-card">
+                <div class="card-icon">👥</div>
+                <div class="card-content">
+                    <h3 id="total-students">0</h3>
+                    <p>Total Students</p>
+                </div>
+            </div>
+            <div class="overview-card">
+                <div class="card-icon">😴</div>
+                <div class="card-content">
+                    <h3 id="avg-sleep">0</h3>
+                    <p>Avg Sleep Hours</p>
+                </div>
+            </div>
+            <div class="overview-card">
+                <div class="card-icon">📚</div>
+                <div class="card-content">
+                    <h3 id="avg-study">0</h3>
+                    <p>Avg Study Hours</p>
+                </div>
+            </div>
+            <div class="overview-card">
+                <div class="card-icon">🎓</div>
+                <div class="card-content">
+                    <h3 id="avg-gpa">0</h3>
+                    <p>Avg GPA</p>
+                </div>
+            </div>
+            <div class="overview-card">
+                <div class="card-icon">📱</div>
+                <div class="card-content">
+                    <h3 id="avg-social">0</h3>
+                    <p>Avg Social Media Hours</p>
+                </div>
+            </div>
+            <div class="overview-card">
+                <div class="card-icon">📊</div>
+                <div class="card-content">
+                    <h3 id="avg-attendance">0</h3>
+                    <p>Avg Attendance %</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Table -->
+    <section id="statistics" class="dashboard-section show">
+        <h2 class="section-title">📈 Key Statistics</h2>
+        <div class="table-container">
+            <table id="statistics-table" class="data-table">
+                <thead>
+                    <tr>
+                        <th>Metric</th>
+                        <th>Minimum</th>
+                        <th>Maximum</th>
+                        <th>Average</th>
+                        <th>Median</th>
+                    </tr>
+                </thead>
+                <tbody id="statistics-tbody">
+                    <!-- Dynamic data -->
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Top 20 Students -->
+    <section id="top-students" class="dashboard-section show">
+        <h2 class="section-title">🏆 Top 20 Students (by GPA)</h2>
+        <div class="table-container">
+            <table id="top-students-table" class="data-table">
+                <thead>
+                    <tr>
+                        <th>Rank</th>
+                        <th>Student ID</th>
+                        <th>Age</th>
+                        <th>Gender</th>
+                        <th>Education Level</th>
+                        <th>GPA</th>
+                        <th>Study Hours</th>
+                        <th>Attendance %</th>
+                        <th>Academic Performance</th>
+                    </tr>
+                </thead>
+                <tbody id="top-students-tbody">
+                    <!-- Dynamic data -->
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Section 1: Overview -->
+    <section id="overview" class="dashboard-section">
+        <h2 class="section-title">📈 Overview</h2>
+        <div class="charts-grid">
+            <div class="chart-card">
+                <div class="chart-header">
+                    <h3>Gender Distribution</h3>
+                </div>
+                <div class="chart-container">
+                    <img src="static/images/gender_distribution.png" alt="Gender Distribution" class="chart-image">
+                </div>
+            </div>
+
+            <div class="chart-card">
+                <div class="chart-header">
+                    <h3>Education Level</h3>
+                </div>
+                <div class="chart-container">
+                    <img src="static/images/education_level_distribution.png" alt="Education Level" class="chart-image">
+                </div>
+            </div>
+
+            <div class="chart-card">
+                <div class="chart-header">
+                    <h3>Stress Level</h3>
+                </div>
+                <div class="chart-container">
+                    <img src="static/images/stress_level_distribution.png" alt="Stress Level" class="chart-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+                    <!-- Section 2: Demographics -->
+                    <section id="demographics" class="dashboard-section">
+                        <h2 class="section-title">👥 Demographics & Sleep</h2>
+                        <div class="charts-grid">
+                            <div class="chart-card">
+                                <div class="chart-header">
+                                    <h3>Device Usage</h3>
+                                </div>
+                                <div class="chart-container">
+                                    <img src="static/images/device_usage_distribution.png" alt="Device Usage" class="chart-image">
+                                </div>
+                            </div>
+
+                            <div class="chart-card">
+                                <div class="chart-header">
+                                    <h3>Sleep Hours</h3>
+                                </div>
+                                <div class="chart-container">
+                                    <img src="static/images/sleep_hours_distribution.png" alt="Sleep Hours" class="chart-image">
+                                </div>
+                            </div>
+
+                            <div class="chart-card">
+                                <div class="chart-header">
+                                    <h3>Internet Usage</h3>
+                                </div>
+                                <div class="chart-container">
+                                    <img src="static/images/internet_usage_distribution.png" alt="Internet Usage" class="chart-image">
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Section 3: Academics -->
+                    <section id="academics" class="dashboard-section">
+                        <h2 class="section-title">🎓 Academic Performance</h2>
+                        <div class="charts-grid">
+                            <div class="chart-card">
+                                <div class="chart-header">
+                                    <h3>GPA Distribution</h3>
+                                </div>
+                                <div class="chart-container">
+                                    <img src="static/images/gpa_distribution.png" alt="GPA Distribution" class="chart-image">
+                                </div>
+                            </div>
+
+                            <div class="chart-card">
+                                <div class="chart-header">
+                                    <h3>Academic Performance</h3>
+                                </div>
+                                <div class="chart-container">
+                                    <img src="static/images/academic_performance_distribution.png" alt="Academic Performance" class="chart-image">
+                                </div>
+                            </div>
+
+                            <div class="chart-card">
+                                <div class="chart-header">
+                                    <h3>Study vs Social Media</h3>
+                                </div>
+                                <div class="chart-container">
+                                    <img src="static/images/study_vs_social_media.png" alt="Study vs Social Media" class="chart-image">
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Section 4: Digital Behavior -->
+                    <section id="digital" class="dashboard-section">
+                        <h2 class="section-title">📱 Digital Behavior</h2>
+                        <div class="charts-grid">
+                            <div class="chart-card">
+                                <div class="chart-header">
+                                    <h3>Social Media Hours</h3>
+                                </div>
+                                <div class="chart-container">
+                                    <img src="static/images/social_media_hours_distribution.png" alt="Social Media Hours" class="chart-image">
+                                </div>
+                            </div>
+
+                            <div class="chart-card">
+                                <div class="chart-header">
+                                    <h3>Social Platform Usage</h3>
+                                </div>
+                                <div class="chart-container">
+                                    <img src="static/images/social_media_platform_usage.png" alt="Platform Usage" class="chart-image">
+                                </div>
+                            </div>
+
+                            <div class="chart-card">
+                                <div class="chart-header">
+                                    <h3>Distraction Score</h3>
+                                </div>
+                                <div class="chart-container">
+                                    <img src="static/images/social_media_distraction_score.png" alt="Distraction Score" class="chart-image">
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Section 5: Impact Analysis -->
+                    <section id="impact" class="dashboard-section">
+                        <h2 class="section-title">⚡ Impact Analysis</h2>
+                        <div class="charts-grid">
+                            <div class="chart-card">
+                                <div class="chart-header">
+                                    <h3>GPA vs Distraction</h3>
+                                </div>
+                                <div class="chart-container">
+                                    <img src="static/images/gpa_vs_distraction_score.png" alt="GPA vs Distraction" class="chart-image">
+                                </div>
+                            </div>
+
+                            <div class="chart-card">
+                                <div class="chart-header">
+                                    <h3>Attendance vs Social Media</h3>
+                                </div>
+                                <div class="chart-container">
+                                    <img src="static/images/attendance_vs_social_media.png" alt="Attendance vs Social" class="chart-image">
+                                </div>
+                            </div>
+
+                            <div class="chart-card">
+                                <div class="chart-header">
+                                    <h3>Screen Time vs Focus</h3>
+                                </div>
+                                <div class="chart-container">
+                                    <img src="static/images/screen_time_vs_focus.png" alt="Screen Time vs Focus" class="chart-image">
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </main>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2024 Education Analytics Dashboard. Analyzing Student Performance & Digital Distraction.</p>
+        </footer>
+    </div>
+
+    <!-- Load SheetJS for Excel file reading -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+    <script src="static/script_enhanced.js"></script>
+    <script src="static/app.js"></script>
+</body>
+</html>
